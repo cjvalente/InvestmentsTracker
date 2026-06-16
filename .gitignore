@@ -1,0 +1,13 @@
+# Default ignored files
+/shelf/
+/workspace.xml
+
+# Environment variables
+.env
+
+# IntelliJ
+.idea/
+
+# Build outputs
+target/
+out/
